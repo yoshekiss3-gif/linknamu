@@ -1,14 +1,13 @@
-// 보여 주기용 더미 값입니다. 실제 내용은 나중에 교체하세요.
 export const profile = {
-  name: "김클로",
-  bio: "세계 최강 바이브코더",
-  image: "/profile-dummy.svg",
+  name: "최종균",
+  bio: "클로드 코딩 초심가 | 요즘에는 AI 개발에 관심이 많아요",
+  image: "/profile.jpg",
 };
 
 export type LinkItem = { id: string; title: string; url: string };
 
 export const links: LinkItem[] = [
-  { id: "github", title: "GitHub", url: "https://github.com" },
-  { id: "linkedin", title: "LinkedIn", url: "https://www.linkedin.com" },
-  { id: "blog", title: "Blog", url: "https://example.com/blog" },
+  { id: "github", title: "♠ 깃허브", url: "https://github.com/yoshekiss3-git" },
+  { id: "blog", title: "☞ 블로그", url: "https://blog.naver.com/yoshekiss3" },
+  { id: "email", title: "☎ 이메일", url: "mailto:yoshekiss3@naver.com" },
 ];

@@ -3,18 +3,26 @@
 @tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #3b2f2a;
+  --muted: #8a766b;
+  --bg-from: #fffaf0;
+  --bg-to: #ffe3cf;
 }
 
 .dark {
-  --background: #0a0a0a;
-  --foreground: #ededed;
+  --foreground: #f6ece4;
+  --muted: #b39f93;
+  --bg-from: #241b18;
+  --bg-to: #3a2620;
 }
 
 body {
   color: var(--foreground);
-  background: var(--background);
+  background: linear-gradient(160deg, var(--bg-from), var(--bg-to)) fixed;
+  min-height: 100vh;
+  font-family: "Pretendard Variable", Pretendard, -apple-system,
+    BlinkMacSystemFont, system-ui, "Apple SD Gothic Neo", "Malgun Gothic",
+    sans-serif;
 }
 
 @layer utilities {

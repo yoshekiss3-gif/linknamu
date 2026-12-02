@@ -8,7 +8,9 @@ export default function Profile({ name, bio, image }: Props) {
         <img
           src={image}
           alt={`${name} 프로필 사진`}
-          className="h-40 w-40 rounded-full object-cover"
+          width={150}
+          height={150}
+          className="h-[150px] w-[150px] rounded-full object-cover shadow-[0_12px_32px_-8px_rgba(160,90,50,0.45)] ring-4 ring-white/70 dark:ring-white/10"
         />
       ) : (
         <div
@@ -18,8 +20,10 @@ export default function Profile({ name, bio, image }: Props) {
           🌳
         </div>
       )}
-      <h1 className="mt-4 text-xl font-bold">{name}</h1>
-      <p className="mt-1 text-gray-600 dark:text-gray-400">{bio}</p>
+      <h1 className="mt-6 text-2xl font-bold tracking-tight">{name}</h1>
+      <p className="mt-2 text-sm leading-relaxed text-[color:var(--muted)] text-balance">
+        {bio}
+      </p>
     </header>
   );
 }
